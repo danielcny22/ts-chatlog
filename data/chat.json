@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "user": "alice",
+    "text": "Hey everyone! How's it going?",
+    "timestamp": "2024-01-15T09:15:23-08:00"
+  },
+  {
+    "id": 2,
+    "user": "bob",
+    "text": "Good morning! Just starting my day.",
+    "timestamp": "2024-01-15T09:18:45-08:00"
+  },
+  {
+    "id": 3,
+    "user": "charlie",
+    "text": "Morning! Coffee first, then I'll be productive.",
+    "timestamp": "2024-01-15T09:22:10-08:00"
+  },
+  {
+    "id": 4,
+    "user": "alice",
+    "text": "Same here. Can't function without caffeine.",
+    "timestamp": "2024-01-15T09:25:33-08:00"
+  },
+  {
+    "id": 5,
+    "user": "bob",
+    "text": "Did you see the meeting notes from yesterday?",
+    "timestamp": "2024-01-15T09:30:12-08:00"
+  },
+  {
+    "id": 6,
+    "user": "charlie",
+    "text": "Not yet, I'll check them after this coffee.",
+    "timestamp": "2024-01-15T09:32:55-08:00"
+  },
+  {
+    "id": 7,
+    "user": "alice",
+    "text": "I'll send you the link.",
+    "timestamp": "2024-01-15T09:35:07-08:00"
+  },
+  {
+    "id": 8,
+    "user": "bob",
+    "text": "Thanks!",
+    "timestamp": "2024-01-15T09:36:20-08:00"
+  },
+  {
+    "id": 9,
+    "user": "charlie",
+    "text": "Got it, thanks Alice.",
+    "timestamp": "2024-01-15T09:40:15-08:00"
+  },
+  {
+    "id": 10,
+    "user": "alice",
+    "text": "No problem. Let me know if you have questions.",
+    "timestamp": "2024-01-15T09:42:30-08:00"
+  },
+  {
+    "id": 11,
+    "user": "bob",
+    "text": "Quick question - when's the deadline?",
+    "timestamp": "2024-01-15T10:15:45-08:00"
+  },
+  {
+    "id": 12,
+    "user": "alice",
+    "text": "End of this week, Friday.",
+    "timestamp": "2024-01-15T10:18:22-08:00"
+  },
+  {
+    "id": 13,
+    "user": "charlie",
+    "text": "That's doable. I'll start on my part today.",
+    "timestamp": "2024-01-15T10:25:10-08:00"
+  },
+  {
+    "id": 14,
+    "user": "bob",
+    "text": "Sounds good. I'll work on mine too.",
+    "timestamp": "2024-01-15T10:28:33-08:00"
+  },
+  {
+    "id": 15,
+    "user": "alice",
+    "text": "Perfect! Let's sync up tomorrow.",
+    "timestamp": "2024-01-15T10:30:50-08:00"
+  },
+  {
+    "id": 16,
+    "user": "bob",
+    "text": "Hey, how's everyone doing today?",
+    "timestamp": "2024-01-16T08:45:12-08:00"
+  },
+  {
+    "id": 17,
+    "user": "charlie",
+    "text": "Doing well! Made good progress yesterday.",
+    "timestamp": "2024-01-16T08:50:25-08:00"
+  },
+  {
+    "id": 18,
+    "user": "alice",
+    "text": "Same here. Almost done with my section.",
+    "timestamp": "2024-01-16T09:05:40-08:00"
+  },
+  {
+    "id": 19,
+    "user": "bob",
+    "text": "Great! Should we schedule a quick review?",
+    "timestamp": "2024-01-16T09:12:15-08:00"
+  },
+  {
+    "id": 20,
+    "user": "charlie",
+    "text": "Yes, let's do it this afternoon if possible.",
+    "timestamp": "2024-01-16T09:18:30-08:00"
+  }
+]
+
